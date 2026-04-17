@@ -1,0 +1,23 @@
+# Pasta de compilação
+out/
+
+# Arquivos de dados (gerados em tempo de execução)
+*.data
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.classpath
+*.project
+.settings/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Arquivos temporários
+*.class
+fontes.txt
