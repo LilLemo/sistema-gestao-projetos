@@ -1,6 +1,6 @@
 # Sistema de Gestão de Projetos e Equipes
 
-> Aplicação desktop desenvolvida em Java com interface gráfica Swing para gerenciamento de projetos, equipes e colaboradores. Projeto desenvolvido como atividade avaliativa (A3) da UC **Programação de Soluções Computacionais** — Anhembi Morumbi, 2026.
+> Aplicação desktop desenvolvida em Java com interface gráfica Swing para gerenciamento de projetos, equipes e colaboradores. Projeto desenvolvido como atividade avaliativa (A3) da UC **Programação de Soluções Computacionais**  Anhembi Morumbi, 2026.
 
 ---
 
@@ -114,7 +114,7 @@ O projeto segue o padrão **MVC** com separação em camadas:
 ## Pré-requisitos
 
 - **Java 17 ou superior** instalado e configurado no PATH
-- Nenhuma dependência externa — usa apenas bibliotecas padrão do Java
+- Nenhuma dependência externa - usa apenas bibliotecas padrão do Java
 
 ### Verificar se o Java está instalado
 
@@ -218,7 +218,7 @@ Autenticação segura com validação de login e senha. Na primeira execução, 
 
 ---
 
-### 2. Painel de Projetos — Administrador
+### 2. Painel de Projetos - Administrador
 
 ![Painel de Projetos](docs/images/02-admin-projetos.png)
 
@@ -226,7 +226,7 @@ Listagem completa dos projetos com cores por prioridade, indicadores visuais de 
 
 ---
 
-### 3. Detalhe do Projeto — Timeline de Notas
+### 3. Detalhe do Projeto - Timeline de Notas
 
 ![Timeline de Notas](docs/images/03-detalhe-timeline.png)
 
@@ -356,7 +356,7 @@ Os dados são armazenados em arquivos de texto com delimitador `|` no diretório
 
 **Leonardo Moura Rebouças**
 - GitHub: [@LilLemo](https://github.com/LilLemo)
-- Curso: Tecnólogo em Inteligência Artificial — Anhembi Morumbi
+- Curso: Tecnólogo em Inteligência Artificial - Anhembi Morumbi
 - Período: 2026
 
 ---
